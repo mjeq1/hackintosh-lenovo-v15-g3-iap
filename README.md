@@ -124,7 +124,7 @@ El problema de fondo era el kext **RestrictEvents**: la versión 1.0.9 cargaba, 
 - Boot-arg `revpatch=sbvmm`.
 - SMBIOS cambiado de `iMac20,1` a `MacBookPro16,2` (mismo serial).
 - Eliminé `BoardProduct` de `PlatformInfo > Generic`.
-- Añadí `-disablegfxfirmware` y `-wex-edp`, y los quité después.
+- Añadí `-disablegfxfirmware` y `-wex-edp`; luego quité `-wex-edp`.
 
 ## Resultado
 
@@ -256,7 +256,7 @@ The root problem was the **RestrictEvents** kext: version 1.0.9 loaded, but it d
 - Boot-arg `revpatch=sbvmm`.
 - SMBIOS changed from `iMac20,1` to `MacBookPro16,2` (same serial).
 - I removed `BoardProduct` from `PlatformInfo > Generic`.
-- Added `-disablegfxfirmware` and `-wex-edp`, then removed them later.
+- Added `-disablegfxfirmware` and `-wex-edp`; then removed `-wex-edp`.
 
 ## Result
 
