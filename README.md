@@ -90,7 +90,7 @@ diskutil mount /dev/disk3s1 ; cd /Volumes/OPENCORE/EFI/OC && cp config.plist con
 ```
 ![Terminal con el comando plutil](assets/terminal-plutil-replace.jpg)
 
-> En este comando `-wex-edp -keep` quedó partido en dos. Lo correcto es `-wex-edp-keep`; lo corregí después.
+> En este comando `-wex-edp -keep` quedó partido en dos. Lo correcto es `-wex-edp-keep`; lo corregí después (y luego lo quité).
 
 ## El fallo
 
@@ -124,7 +124,7 @@ El problema de fondo era el kext **RestrictEvents**: la versión 1.0.9 cargaba, 
 - Boot-arg `revpatch=sbvmm`.
 - SMBIOS cambiado de `iMac20,1` a `MacBookPro16,2` (mismo serial).
 - Eliminé `BoardProduct` de `PlatformInfo > Generic`.
-- Corregí `-wex-edp-keep` y añadí `-disablegfxfirmware`.
+- Añadí `-disablegfxfirmware` y `-wex-edp`, y los quité después.
 
 ## Resultado
 
@@ -222,7 +222,7 @@ diskutil mount /dev/disk3s1 ; cd /Volumes/OPENCORE/EFI/OC && cp config.plist con
 ```
 ![Terminal with the plutil command](assets/terminal-plutil-replace.jpg)
 
-> In this command `-wex-edp -keep` got split in two. The correct form is `-wex-edp-keep`; I fixed it later.
+> In this command `-wex-edp -keep` got split in two. The correct form is `-wex-edp-keep`; I fixed it later (then removed it).
 
 ## The failure
 
@@ -256,7 +256,7 @@ The root problem was the **RestrictEvents** kext: version 1.0.9 loaded, but it d
 - Boot-arg `revpatch=sbvmm`.
 - SMBIOS changed from `iMac20,1` to `MacBookPro16,2` (same serial).
 - I removed `BoardProduct` from `PlatformInfo > Generic`.
-- I fixed `-wex-edp-keep` and added `-disablegfxfirmware`.
+- Added `-disablegfxfirmware` and `-wex-edp`, then removed them later.
 
 ## Result
 
