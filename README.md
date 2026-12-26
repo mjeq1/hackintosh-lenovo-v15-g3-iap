@@ -43,6 +43,20 @@ Un Hackintosh es un PC normal (no Mac) que ejecuta macOS. macOS está hecho para
 
 **¿Qué pasa si rompo el `config.plist`?** Guarda siempre una copia. Si no tienes otra PC, puedes recuperar con un dispositivo que lea USB (TV, otro móvil) como hice yo.
 
+## Configuración de la BIOS
+
+Para que la Iris Xe funcione bien y sin problemas en esta PC, desactivé en la BIOS lo que ya está desactivado en las capturas. La configuración que uso:
+
+![Menú Boot de la BIOS](assets/bios-boot.jpg)
+
+![Menú Security de la BIOS](assets/bios-security.jpg)
+
+![Menú Configuration de la BIOS](assets/bios-configuration.jpg)
+
+- **Boot:** Fast Boot desactivado; USB Boot activado.
+- **Security:** Secure Boot desactivado; Intel Platform Trust Technology desactivado; Device Guard desactivado.
+- **Configuration:** SATA en modo AHCI; virtualización, VT-d e Hyper-Threading desactivados.
+
 ## Inicio
 
 El 21 de diciembre de 2026, luego de 4 días, pude crear una EFI funcional específicamente para mi equipo, así que preparé el entorno de OpenCore. OpenCore funcionó correctamente y reconoció macOS Tahoe Recovery junto con la EFI y los kexts, por lo que procedí a instalar macOS en mi SSD desde el USB.
@@ -174,6 +188,20 @@ A Hackintosh is a normal PC (not a Mac) that runs macOS. macOS is built for Appl
 **Why does `config.plist` have placeholders?** The original had my serial, MLB and SMBIOS UUID. I replaced them with placeholders so I do not publish personal data. Fill them in with your own values using GenSMBIOS.
 
 **What if I break `config.plist`?** Always keep a copy. If you have no other PC, you can recover with a device that reads USB (TV, another phone) as I did.
+
+## BIOS configuration
+
+For the Iris Xe to work well and without problems on this PC, I disabled in the BIOS what is already disabled in the screenshots. The configuration I use:
+
+![BIOS Boot menu](assets/bios-boot.jpg)
+
+![BIOS Security menu](assets/bios-security.jpg)
+
+![BIOS Configuration menu](assets/bios-configuration.jpg)
+
+- **Boot:** Fast Boot disabled; USB Boot enabled.
+- **Security:** Secure Boot disabled; Intel Platform Trust Technology disabled; Device Guard disabled.
+- **Configuration:** SATA set to AHCI; virtualization, VT-d and Hyper-Threading disabled.
 
 ## Start
 
